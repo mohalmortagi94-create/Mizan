@@ -1,0 +1,26 @@
+{
+  "name": "مِيزان | المنظومة المحاسبية المتكاملة",
+  "short_name": "مِيزان",
+  "description": "منظومة محاسبية عربية متكاملة مع Excel ذكي ووكيل ذكاء اصطناعي، تعمل على أندرويد و iOS وويندوز.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#f6f7f9",
+  "theme_color": "#121e30",
+  "categories": ["business", "finance", "productivity"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "قيد يومية جديد", "short_name": "قيد جديد", "url": "/journal?new=1", "description": "تسجيل قيد محاسبي مزدوج" },
+    { "name": "فاتورة جديدة", "short_name": "فاتورة", "url": "/invoices?new=1", "description": "إصدار فاتورة مبيعات أو مشتريات" },
+    { "name": "مصنف Excel", "short_name": "Excel", "url": "/workspace", "description": "محرر Excel المتكامل" },
+    { "name": "الوكيل الذكي", "short_name": "الوكيل", "url": "/assistant", "description": "مساعد المحاسبة الذكي" }
+  ]
+}
